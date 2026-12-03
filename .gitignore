@@ -1,0 +1,9 @@
+# Executaveis e arquivos compilados
+/build/
+
+# Arquivos indexados gerados
+/dados/*.idx*
+
+# Arquivos locais e temporarios
+.env
+*.o
